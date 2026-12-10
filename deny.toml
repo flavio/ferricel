@@ -72,6 +72,8 @@ feature-depth = 1
 ignore = [
   { id = "RUSTSEC-2024-0320", reason = "yaml-rust is no longer maintained, this is a dependency of syntec, used only by ferricel cli" },
   { id = "RUSTSEC-2025-0141", reason = "bincode is no longer maintained, this is a dependency of syntec, used only by ferricel cli" },
+  { id = "RUSTSEC-2026-0543", reason = "chrono is no longer maintained, this is a dependency of the cel crate" },
+  { id = "RUSTSEC-2026-0555", reason = "chrono-tz is no longer maintained, this is a dependency of the cel crate" },
 ]
 # If this is true, then cargo deny will use the git executable to fetch advisory database.
 # If this is false, then it uses a built-in git library.
@@ -83,17 +85,18 @@ ignore = [
 # More documentation for the licenses section can be found here:
 # https://embarkstudios.github.io/cargo-deny/checks/licenses/cfg.html
 [licenses]
-# List of explicitly allowed licenses
-# See https://spdx.org/licenses/ for list of possible licenses
-# [possible values: any SPDX 3.11 short identifier (+ optional exception)].
 allow = [
   "Apache-2.0 WITH LLVM-exception",
   "Apache-2.0",
+  "BSD-2-Clause",
   "BSD-3-Clause",
   "MIT",
+  "MPL-2.0",
   "Unicode-3.0",
   "Zlib",
-]
+] # List of explicitly allowed licenses
+# See https://spdx.org/licenses/ for list of possible licenses
+# [possible values: any SPDX 3.11 short identifier (+ optional exception)].
 # The confidence threshold for detecting a license from license text.
 # The higher the value, the more closely the license text must be to the
 # canonical license text of a valid SPDX license file.
