@@ -400,7 +400,7 @@ checksum = "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e"
 
 [[package]]
 name = "conformance"
-version = "0.14.0"
+version = "0.15.0"
 dependencies = [
  "base64 0.23.1",
  "ferricel-core",
@@ -852,7 +852,7 @@ checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 
 [[package]]
 name = "ferricel"
-version = "0.14.0"
+version = "0.15.0"
 dependencies = [
  "anyhow",
  "assert_cmd",
@@ -874,7 +874,7 @@ dependencies = [
 
 [[package]]
 name = "ferricel-core"
-version = "0.14.0"
+version = "0.15.0"
 dependencies = [
  "anyhow",
  "cel",
@@ -895,7 +895,7 @@ dependencies = [
 
 [[package]]
 name = "ferricel-types"
-version = "0.14.0"
+version = "0.15.0"
 dependencies = [
  "prost",
  "prost-build",
@@ -2191,7 +2191,7 @@ dependencies = [
 
 [[package]]
 name = "runtime"
-version = "0.14.0"
+version = "0.15.0"
 dependencies = [
  "anyhow",
  "base64 0.23.1",
