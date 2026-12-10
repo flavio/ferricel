@@ -1439,7 +1439,8 @@ mod tests {
         let engine = WasmEngine::default();
         let mut store = Store::new(&engine, ());
         let memory =
-            wasmtime::Memory::new(&mut store, wasmtime::MemoryType::new(1, Some(1))).unwrap();
+            wasmtime::Memory::new(&mut store, wasmtime::MemoryType::new(1, Some(1)).unwrap())
+                .unwrap();
         memory
             .write(&mut store, 0, &(0..10).collect::<Vec<u8>>())
             .unwrap();
