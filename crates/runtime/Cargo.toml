@@ -25,7 +25,6 @@ prost-types = { workspace = true }
 regex-lite = "0.1"
 semver = { workspace = true }
 serde = { workspace = true }
-serde_bytes = "0.11"
 serde_json = { workspace = true }
 slog = { workspace = true }
 thiserror = { workspace = true }
